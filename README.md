@@ -11,3 +11,4 @@ Binary security researcher focused on **Pwn**, **Reverse Engineering**, and **Li
 ## Find me
 
 - GitHub: [@oneyigod](https://github.com/oneyigod)
+- Main GitHub: [@Yigods](https://github.com/Yigods)
